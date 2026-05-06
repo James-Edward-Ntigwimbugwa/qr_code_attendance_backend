@@ -1,0 +1,90 @@
+DEBUG 2026-05-06 23:13:39,931 247400 functional celery.utils.functional head_from_fun 
+def chord(self, header, body, partial_args=0, interval=1, countdown=2, max_retries=3, eager=4, **kwargs):
+    return 1
+ /home/james/Public/Projects/attendance_qr_scanner_backend/venv/lib/python3.13/site-packages/celery/utils/functional.py 375
+DEBUG 2026-05-06 23:13:39,935 247400 functional celery.utils.functional head_from_fun 
+def chunks(task, it, n):
+    return 1
+ /home/james/Public/Projects/attendance_qr_scanner_backend/venv/lib/python3.13/site-packages/celery/utils/functional.py 375
+DEBUG 2026-05-06 23:13:39,938 247400 functional celery.utils.functional head_from_fun 
+def unlock_chord(self, group_id, callback, interval=0, max_retries=1, result=2, Result=3, GroupResult=4, result_from_tuple=5, **kwargs):
+    return 1
+ /home/james/Public/Projects/attendance_qr_scanner_backend/venv/lib/python3.13/site-packages/celery/utils/functional.py 375
+DEBUG 2026-05-06 23:13:39,939 247400 functional celery.utils.functional head_from_fun 
+def backend_cleanup():
+    return 1
+ /home/james/Public/Projects/attendance_qr_scanner_backend/venv/lib/python3.13/site-packages/celery/utils/functional.py 375
+DEBUG 2026-05-06 23:13:39,940 247400 functional celery.utils.functional head_from_fun 
+def group(self, tasks, result, group_id, partial_args, add_to_parent=0):
+    return 1
+ /home/james/Public/Projects/attendance_qr_scanner_backend/venv/lib/python3.13/site-packages/celery/utils/functional.py 375
+DEBUG 2026-05-06 23:13:39,940 247400 functional celery.utils.functional head_from_fun 
+def xmap(task, it):
+    return 1
+ /home/james/Public/Projects/attendance_qr_scanner_backend/venv/lib/python3.13/site-packages/celery/utils/functional.py 375
+DEBUG 2026-05-06 23:13:39,941 247400 functional celery.utils.functional head_from_fun 
+def send_notification(message, subject, template, receivers, callback_item=0, item_type=1, cc_list=2, sender=3, extra_context=4):
+    return 1
+ /home/james/Public/Projects/attendance_qr_scanner_backend/venv/lib/python3.13/site-packages/celery/utils/functional.py 375
+DEBUG 2026-05-06 23:13:39,942 247400 functional celery.utils.functional head_from_fun 
+def accumulate(self, *args, **kwargs):
+    return 1
+ /home/james/Public/Projects/attendance_qr_scanner_backend/venv/lib/python3.13/site-packages/celery/utils/functional.py 375
+DEBUG 2026-05-06 23:13:39,942 247400 functional celery.utils.functional head_from_fun 
+def chain(*args, **kwargs):
+    return 1
+ /home/james/Public/Projects/attendance_qr_scanner_backend/venv/lib/python3.13/site-packages/celery/utils/functional.py 375
+DEBUG 2026-05-06 23:13:39,943 247400 functional celery.utils.functional head_from_fun 
+def xstarmap(task, it):
+    return 1
+ /home/james/Public/Projects/attendance_qr_scanner_backend/venv/lib/python3.13/site-packages/celery/utils/functional.py 375
+DEBUG 2026-05-06 23:13:39,944 247400 functional celery.utils.functional head_from_fun 
+def send_notification_via_code(receivers, code, context=0, callback_item=1, item_type=2, sender=3, html_template=4):
+    return 1
+ /home/james/Public/Projects/attendance_qr_scanner_backend/venv/lib/python3.13/site-packages/celery/utils/functional.py 375
+DEBUG 2026-05-06 23:13:41,142 247463 functional celery.utils.functional head_from_fun 
+def chunks(task, it, n):
+    return 1
+ /home/james/Public/Projects/attendance_qr_scanner_backend/venv/lib/python3.13/site-packages/celery/utils/functional.py 375
+DEBUG 2026-05-06 23:13:41,147 247463 functional celery.utils.functional head_from_fun 
+def unlock_chord(self, group_id, callback, interval=0, max_retries=1, result=2, Result=3, GroupResult=4, result_from_tuple=5, **kwargs):
+    return 1
+ /home/james/Public/Projects/attendance_qr_scanner_backend/venv/lib/python3.13/site-packages/celery/utils/functional.py 375
+DEBUG 2026-05-06 23:13:41,148 247463 functional celery.utils.functional head_from_fun 
+def group(self, tasks, result, group_id, partial_args, add_to_parent=0):
+    return 1
+ /home/james/Public/Projects/attendance_qr_scanner_backend/venv/lib/python3.13/site-packages/celery/utils/functional.py 375
+DEBUG 2026-05-06 23:13:41,148 247463 functional celery.utils.functional head_from_fun 
+def send_notification(message, subject, template, receivers, callback_item=0, item_type=1, cc_list=2, sender=3, extra_context=4):
+    return 1
+ /home/james/Public/Projects/attendance_qr_scanner_backend/venv/lib/python3.13/site-packages/celery/utils/functional.py 375
+DEBUG 2026-05-06 23:13:41,149 247463 functional celery.utils.functional head_from_fun 
+def xmap(task, it):
+    return 1
+ /home/james/Public/Projects/attendance_qr_scanner_backend/venv/lib/python3.13/site-packages/celery/utils/functional.py 375
+DEBUG 2026-05-06 23:13:41,149 247463 functional celery.utils.functional head_from_fun 
+def backend_cleanup():
+    return 1
+ /home/james/Public/Projects/attendance_qr_scanner_backend/venv/lib/python3.13/site-packages/celery/utils/functional.py 375
+DEBUG 2026-05-06 23:13:41,150 247463 functional celery.utils.functional head_from_fun 
+def chain(*args, **kwargs):
+    return 1
+ /home/james/Public/Projects/attendance_qr_scanner_backend/venv/lib/python3.13/site-packages/celery/utils/functional.py 375
+DEBUG 2026-05-06 23:13:41,150 247463 functional celery.utils.functional head_from_fun 
+def xstarmap(task, it):
+    return 1
+ /home/james/Public/Projects/attendance_qr_scanner_backend/venv/lib/python3.13/site-packages/celery/utils/functional.py 375
+DEBUG 2026-05-06 23:13:41,151 247463 functional celery.utils.functional head_from_fun 
+def accumulate(self, *args, **kwargs):
+    return 1
+ /home/james/Public/Projects/attendance_qr_scanner_backend/venv/lib/python3.13/site-packages/celery/utils/functional.py 375
+DEBUG 2026-05-06 23:13:41,152 247463 functional celery.utils.functional head_from_fun 
+def chord(self, header, body, partial_args=0, interval=1, countdown=2, max_retries=3, eager=4, **kwargs):
+    return 1
+ /home/james/Public/Projects/attendance_qr_scanner_backend/venv/lib/python3.13/site-packages/celery/utils/functional.py 375
+DEBUG 2026-05-06 23:13:41,153 247463 functional celery.utils.functional head_from_fun 
+def send_notification_via_code(receivers, code, context=0, callback_item=1, item_type=2, sender=3, html_template=4):
+    return 1
+ /home/james/Public/Projects/attendance_qr_scanner_backend/venv/lib/python3.13/site-packages/celery/utils/functional.py 375
+INFO 2026-05-06 23:13:41,166 247463 autoreload django.utils.autoreload run_with_reloader Watching for file changes with StatReloader /home/james/Public/Projects/attendance_qr_scanner_backend/venv/lib/python3.13/site-packages/django/utils/autoreload.py 681
+INFO 2026-05-06 23:13:41,166 247463 autoreload django.utils.autoreload run_with_reloader Watching for file changes with StatReloader /home/james/Public/Projects/attendance_qr_scanner_backend/venv/lib/python3.13/site-packages/django/utils/autoreload.py 681
